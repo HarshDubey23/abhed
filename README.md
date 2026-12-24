@@ -6,7 +6,7 @@ AI agents now refund customers, change records and send data on their own. When 
 
 *Abhed* (अभेद) is Hindi for "impenetrable".
 
-**Live:** [abhed.onrender.com](https://abhed.onrender.com) (free Render instance: the first visit after a quiet spell takes about a minute to wake) · Built for **CodeX 3.0 · Hack Arena · PS5: AI Agent Governance and Human Accountability Operating System**. The companies in the demo (NovaBank, Bazaar.in, Zentro Logistics and the rest) are fictional.
+**Demo:** [watch the video](docs/video/abhed-demo.mp4). The hosted copy at `abhed.onrender.com` is offline for now, so [run it yourself](#10-run-it-yourself) and use your own address wherever the steps below name it. · Built for **CodeX 3.0 · Hack Arena · PS5: AI Agent Governance and Human Accountability Operating System**. The companies in the demo (NovaBank, Bazaar.in, Zentro Logistics and the rest) are fictional.
 
 **Documents:** [Connect guide (PDF)](docs/Abhed_Connect_Guide.pdf) · [How the gateway works, 2 pages (PDF)](docs/Abhed_Gateway_Explained.pdf) · [Solution brief](docs/Abhed_Solution_Brief.pdf) · [Pricing note](docs/Abhed_Pricing_Note.pdf) · [Round 1 deck](docs/Abhed_Round1_Deck.pdf) · [Demo script](DEMO_SCRIPT.md)
 
